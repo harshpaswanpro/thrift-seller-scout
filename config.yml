@@ -1,0 +1,68 @@
+# Change anything here and run `sellerscout run` again.
+base: {name: Chhatarpur office, lat: 28.5067, lon: 77.1750}   # Chhatarpur metro station, near Zoop's office
+week: [Mon, Tue, Wed, Thu, Fri, Sat]
+
+day:
+  start: 11                 # most markets in the guides open between 10 and 11:30
+  minutes: 480              # one field day, travel from the office included
+  visit: 12                 # ASSUMPTION: minutes to reach the next door and pitch
+  call: 3                   # ASSUMPTION: minutes to ring a shop first
+  fixed_trip: 12            # ASSUMPTION: walk and wait on each trip between markets
+  per_km: 2.8               # ASSUMPTION: metro or auto, minutes per straight-line km
+  most_stops: 3
+
+chance:                     # ASSUMPTION: chance that an open shop agrees to sell on the app
+  ordinary: 0.04
+  used_market: 0.12         # shops in markets where reporters found used clothes on sale
+  says_so: 0.25             # the shop's own name says thrift, used, vintage or surplus
+  open_if_unknown: 0.857    # closing day not published: 6 days in 7
+
+goal_per_month: 50          # sellers a month asked of a full-time associate in another Zoop job advert
+
+shops:
+  radius_km: 0.35
+  least_confidence: 0.2
+  says_so: 'thrift|second.?hand|pre.?loved|used cloth|vintage|surplus|stock ?lot'
+  chains: "levi|relaxo|bata\\b|nike|adidas|puma|reebok|zara|h&m|pantaloon|westside|zudio|max fashion|lifestyle|shoppers stop|fabindia|biba|manyavar|raymond|allen solly|van heusen|peter england|louis philippe|jockey|woodland|skechers|crocs|uniqlo|marks|trends|lenskart|decathlon|metro shoes|khadim|campus shoes|asian shoes|red tape|liberty|us polo|u\\.s\\. polo|tommy|calvin|benetton|pepe jeans|lee cooper|wrangler|mufti|w for woman|aurelia|birkenstock|v-?mart|vishal mega|reliance|birla"
+
+# closed: weekly closing day in two market guides read on 22 December 2026. unknown means neither guide lists it.
+# used: a newspaper found used clothes on sale there. See data/README.md for every source.
+markets:
+  - {name: Chandni Chowk, lat: 28.6556, lon: 77.2300, radius_km: 0.55, closed: Sun}
+  - {name: Gandhi Nagar, lat: 28.6612, lon: 77.2642, closed: Mon}
+  - {name: Connaught Place, lat: 28.6328, lon: 77.2190, closed: Sun}
+  - {name: Janpath, lat: 28.6275, lon: 77.2190, radius_km: 0.3, closed: Sun, used: true}
+  - {name: Karol Bagh, lat: 28.6483, lon: 77.1907, closed: Mon}
+  - {name: Tank Road, lat: 28.6514, lon: 77.1830, closed: unknown}
+  - {name: Lajpat Nagar, lat: 28.5696, lon: 77.2417, closed: Mon}
+  - {name: Kamla Nagar, lat: 28.6808, lon: 77.2046, closed: Mon}
+  - {name: Shahpur Jat, lat: 28.5490, lon: 77.2132, closed: Sun}
+  - {name: Rajouri Garden, lat: 28.6451, lon: 77.1216, closed: Wed}
+  - {name: Krishna Nagar, lat: 28.6588, lon: 77.2804, closed: unknown}
+  - {name: Tilak Nagar, lat: 28.6373, lon: 77.0947, closed: unknown}
+  - {name: Laxmi Nagar, lat: 28.6335, lon: 77.2791, closed: Mon}
+  - {name: Uttam Nagar, lat: 28.6216, lon: 77.0613, closed: unknown}
+  - {name: South Extension, lat: 28.5685, lon: 77.2204, closed: Mon}
+  - {name: Rani Bagh, lat: 28.6864, lon: 77.1295, closed: unknown}
+  - {name: Zakir Nagar, lat: 28.5669, lon: 77.2831, closed: unknown}
+  - {name: Jwala Heri, lat: 28.6687, lon: 77.1031, closed: Wed}
+  - {name: Rohini Sector 7, lat: 28.7083, lon: 77.1221, closed: unknown}
+  - {name: Malviya Nagar, lat: 28.5351, lon: 77.2101, closed: unknown}
+  - {name: Sarojini Nagar, lat: 28.5770, lon: 77.1961, closed: Mon, used: true}
+  - {name: Lajpat Nagar 4, lat: 28.5630, lon: 77.2447, closed: unknown}
+  - {name: Sadar Bazar, lat: 28.6592, lon: 77.2115, closed: Sun}
+  - {name: Azad Market, lat: 28.6643, lon: 77.2085, closed: unknown, used: true}
+  - {name: Greater Kailash M Block, lat: 28.5498, lon: 77.2362, closed: Tue}
+  - {name: Model Town, lat: 28.7063, lon: 77.1910, closed: unknown}
+  - {name: Shaheen Bagh, lat: 28.5437, lon: 77.3031, closed: unknown}
+  - {name: Raghubir Nagar, lat: 28.6530, lon: 77.1100, radius_km: 0.6, closed: unknown, used: true}
+
+famous_week: [Sarojini Nagar, Lajpat Nagar, Karol Bagh, Connaught Place, Chandni Chowk, Kamla Nagar]   # what most people would do
+
+scenarios:
+  runs: 300
+  seed: 7
+  ordinary: [0.01, 0.10]
+  used_times: [1, 6]        # used markets are this many times better than ordinary ones. 1 means no better
+  says_so_times: [1, 10]
+  visit: [8, 20]

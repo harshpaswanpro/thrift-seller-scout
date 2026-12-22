@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sellerscout"
+version = "1.0.0"
+description = "Which Delhi markets should a scout visit, on which day, to sign up thrift sellers? A planner on real shop listings"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyyaml>=6.0",
+    "matplotlib>=3.9",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+extract = ["duckdb>=1.1"]
+dev = ["pytest>=8.0", "ruff>=0.8"]
+
+[project.scripts]
+sellerscout = "sellerscout.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sellerscout = ["*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 140
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/sellerscout/kit.py" = ["E501"]        # call scripts read better on one line

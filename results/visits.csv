@@ -1,0 +1,218 @@
+day,order,stop,market,name,kind,first_step,confidence,map
+Mon,1,1,Chandni Chowk,Deep Chand Shyam Sunder,clothes,Visit,0.9,https://www.google.com/maps/search/?api=1&query=28.65441%2C77.2291
+Mon,2,1,Chandni Chowk,Hazari Lal Jain & Bros,clothes,Visit,0.9,https://www.google.com/maps/search/?api=1&query=28.65634%2C77.22859
+Mon,3,1,Chandni Chowk,M Rastogi and Sons,clothes,Visit,0.9,https://www.google.com/maps/search/?api=1&query=28.65528%2C77.22895
+Mon,4,1,Chandni Chowk,Murari Lal Manav Kumar,clothes,Visit,0.9,https://www.google.com/maps/search/?api=1&query=28.6562%2C77.23075
+Mon,5,1,Chandni Chowk,Rajdhani Saree Sadan,clothes,Visit,0.9,https://www.google.com/maps/search/?api=1&query=28.65312%2C77.22873
+Mon,6,1,Chandni Chowk,Kapoor Silk & Sarees Private Limited,clothes,Visit,0.89,https://www.google.com/maps/search/?api=1&query=28.65391%2C77.22773
+Mon,7,1,Chandni Chowk,Mahavir Collections,clothes,Visit,0.89,https://www.google.com/maps/search/?api=1&query=28.6563%2C77.22825
+Mon,8,1,Chandni Chowk,Shree Gaur Hari Sarees,clothes,Visit,0.89,https://www.google.com/maps/search/?api=1&query=28.65359%2C77.22861
+Mon,9,1,Chandni Chowk,Anil Bhai Chandni Chowk,clothes,Visit,0.88,https://www.google.com/maps/search/?api=1&query=28.65665%2C77.22817
+Mon,10,1,Chandni Chowk,Devatha The Saree Shop,clothes,Visit,0.88,https://www.google.com/maps/search/?api=1&query=28.65561%2C77.22731
+Mon,11,1,Chandni Chowk,Sahir Creation SMC,clothes,Visit,0.88,https://www.google.com/maps/search/?api=1&query=28.65797%2C77.22593
+Mon,12,1,Chandni Chowk,Shree Bankey Bihari Sarees,clothes,Visit,0.88,https://www.google.com/maps/search/?api=1&query=28.65432%2C77.22789
+Mon,13,1,Chandni Chowk,Apsara Fab,clothes,Visit,0.87,https://www.google.com/maps/search/?api=1&query=28.65429%2C77.22831
+Mon,14,1,Chandni Chowk,Festive Cards,clothes,Visit,0.87,https://www.google.com/maps/search/?api=1&query=28.65158%2C77.22866
+Mon,15,1,Chandni Chowk,Mittal Emporium,clothes,Visit,0.87,https://www.google.com/maps/search/?api=1&query=28.65619%2C77.23075
+Mon,16,1,Chandni Chowk,Nu Look Fashions,clothes,Visit,0.87,https://www.google.com/maps/search/?api=1&query=28.65493%2C77.22853
+Mon,17,1,Chandni Chowk,Pimashni,clothes,Visit,0.87,https://www.google.com/maps/search/?api=1&query=28.6564%2C77.22631
+Mon,18,1,Chandni Chowk,Samunder Heritage,clothes,Visit,0.87,https://www.google.com/maps/search/?api=1&query=28.65626%2C77.22812
+Mon,19,1,Chandni Chowk,Wadhwa Traders,clothes,Visit,0.87,https://www.google.com/maps/search/?api=1&query=28.65888%2C77.23149
+Mon,20,1,Chandni Chowk,Poonam Fancy Textiles,clothes,Visit,0.86,https://www.google.com/maps/search/?api=1&query=28.65665%2C77.22665
+Mon,21,1,Chandni Chowk,Aarti Saree Emporium,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.65333%2C77.22863
+Mon,22,1,Chandni Chowk,Bhagwatee Fashions,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.6566%2C77.22488
+Mon,23,1,Chandni Chowk,Charu Design Concepts,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.65432%2C77.22795
+Mon,24,1,Chandni Chowk,Mahajan Rumal Centre,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.65598%2C77.22488
+Mon,25,1,Chandni Chowk,Mahawar Garments,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.65646%2C77.22595
+Mon,26,1,Chandni Chowk,Nand Lal Hari Chand,bags,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.65572%2C77.23065
+Mon,27,1,Chandni Chowk,Om Traders,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.65087%2C77.23102
+Mon,28,1,Chandni Chowk,Rajender Nath Chotey Lal,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.6556%2C77.22959
+Mon,29,1,Chandni Chowk,Safari Bag Exclusive Store - Chandni Chowk,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.65621%2C77.23011
+Mon,30,1,Chandni Chowk,Sanjeev Store/Lovebird lingerie,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.65635%2C77.22999
+Mon,31,1,Chandni Chowk,Tek Chand Arjit Goyal Best Bridal Lehenga And Saree Shop,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.65597%2C77.22988
+Mon,32,1,Chandni Chowk,The Boutique,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.65999%2C77.22871
+Mon,33,1,Chandni Chowk,Vij Brothers,bags,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.65108%2C77.22948
+Mon,34,1,Chandni Chowk,Jindal Designs,clothes,Visit,0.84,https://www.google.com/maps/search/?api=1&query=28.65533%2C77.22899
+Mon,35,1,Chandni Chowk,Sabharwal Sarees Emporium,clothes,"Call, then visit",0.69,https://www.google.com/maps/search/?api=1&query=28.65609%2C77.22748
+Tue,1,1,Karol Bagh,Frontier Shoes,shoes,Visit,0.93,https://www.google.com/maps/search/?api=1&query=28.64831%2C77.19403
+Tue,2,1,Karol Bagh,Amar Fashion Centre,clothes,Visit,0.92,https://www.google.com/maps/search/?api=1&query=28.64963%2C77.19339
+Tue,3,1,Karol Bagh,Pratap Clothiers,clothes,Visit,0.92,https://www.google.com/maps/search/?api=1&query=28.64683%2C77.18976
+Tue,4,1,Karol Bagh,Saluja footwear,shoes,Visit,0.91,https://www.google.com/maps/search/?api=1&query=28.6489%2C77.19258
+Tue,5,1,Karol Bagh,KashmiriLal Fashionable Handlooms,clothes,Visit,0.9,https://www.google.com/maps/search/?api=1&query=28.64761%2C77.19138
+Tue,6,1,Karol Bagh,Puri Emporio,clothes,Visit,0.9,https://www.google.com/maps/search/?api=1&query=28.64828%2C77.19043
+Tue,7,1,Karol Bagh,Aysha Footwear,shoes,Visit,0.89,https://www.google.com/maps/search/?api=1&query=28.64883%2C77.19386
+Tue,8,1,Karol Bagh,Bau Ji Zari Wala,clothes,Visit,0.88,https://www.google.com/maps/search/?api=1&query=28.64992%2C77.19181
+Tue,9,1,Karol Bagh,Paul Garments,clothes,Visit,0.88,https://www.google.com/maps/search/?api=1&query=28.64778%2C77.19025
+Tue,10,1,Karol Bagh,Sahiba Night Wear and Lingerie,clothes,Visit,0.87,https://www.google.com/maps/search/?api=1&query=28.64905%2C77.19159
+Tue,11,1,Karol Bagh,Wink,clothes,Visit,0.86,https://www.google.com/maps/search/?api=1&query=28.64687%2C77.18966
+Tue,12,1,Karol Bagh,Cindy Footwears,shoes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.6456%2C77.1907
+Tue,13,1,Karol Bagh,Klick Selections,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.64577%2C77.18886
+Tue,14,1,Karol Bagh,Rohan Fabrics Private Limited,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.64977%2C77.19001
+Tue,15,1,Karol Bagh,Sri Kamakshi Silk House,clothes,Visit,0.82,https://www.google.com/maps/search/?api=1&query=28.64734%2C77.19
+Tue,16,1,Karol Bagh,Comarsons,clothes,Visit,0.81,https://www.google.com/maps/search/?api=1&query=28.64728%2C77.19017
+Tue,17,1,Karol Bagh,Rawal Pindi EMB,clothes,Visit,0.79,https://www.google.com/maps/search/?api=1&query=28.64944%2C77.1916
+Tue,18,2,Kamla Nagar,S.R. Sons,clothes,Visit,0.98,https://www.google.com/maps/search/?api=1&query=28.67795%2C77.20612
+Tue,19,2,Kamla Nagar,Sharil Suits and Sarees,clothes,Visit,0.98,https://www.google.com/maps/search/?api=1&query=28.68165%2C77.20519
+Tue,20,2,Kamla Nagar,Tanishq Jewellery,clothes,Visit,0.97,https://www.google.com/maps/search/?api=1&query=28.68378%2C77.20419
+Tue,21,2,Kamla Nagar,VIP Kurta Shop,clothes,Visit,0.96,https://www.google.com/maps/search/?api=1&query=28.68248%2C77.20164
+Tue,22,2,Kamla Nagar,Lagan - The Wedding Studio,clothes,Visit,0.93,https://www.google.com/maps/search/?api=1&query=28.68127%2C77.20436
+Tue,23,2,Kamla Nagar,Shakti Store,clothes,Visit,0.93,https://www.google.com/maps/search/?api=1&query=28.68074%2C77.2043
+Tue,24,2,Kamla Nagar,Sindhi Garments,clothes,Visit,0.93,https://www.google.com/maps/search/?api=1&query=28.67856%2C77.20341
+Tue,25,2,Kamla Nagar,Uni.Vastrr,clothes,Visit,0.93,https://www.google.com/maps/search/?api=1&query=28.67949%2C77.20384
+Tue,26,2,Kamla Nagar,OYM Marquess Emporrio,clothes,Visit,0.9,https://www.google.com/maps/search/?api=1&query=28.68158%2C77.20174
+Tue,27,2,Kamla Nagar,Delhi 2 London,clothes,Visit,0.89,https://www.google.com/maps/search/?api=1&query=28.68173%2C77.20713
+Tue,28,2,Kamla Nagar,Fashka Emporium,clothes,Visit,0.88,https://www.google.com/maps/search/?api=1&query=28.68196%2C77.2028
+Tue,29,2,Kamla Nagar,Apsara Sarees Pvt. Ltd.,clothes,Visit,0.86,https://www.google.com/maps/search/?api=1&query=28.68169%2C77.20166
+Tue,30,2,Kamla Nagar,Manisha chappel center,shoes,Visit,0.83,https://www.google.com/maps/search/?api=1&query=28.68049%2C77.2043
+Tue,31,2,Kamla Nagar,Karachi Vastra Bhandar,clothes,Visit,0.82,https://www.google.com/maps/search/?api=1&query=28.67779%2C77.20418
+Tue,32,2,Kamla Nagar,Mubarkaan,clothes,Visit,0.82,https://www.google.com/maps/search/?api=1&query=28.67914%2C77.20383
+Tue,33,2,Kamla Nagar,Pranisha,clothes,Visit,0.8,https://www.google.com/maps/search/?api=1&query=28.68161%2C77.20514
+Wed,1,1,Sarojini Nagar,Kala Mahal,clothes,Visit,0.96,https://www.google.com/maps/search/?api=1&query=28.57706%2C77.19605
+Wed,2,1,Sarojini Nagar,Purnima Sarees,clothes,Visit,0.92,https://www.google.com/maps/search/?api=1&query=28.57646%2C77.19658
+Wed,3,1,Sarojini Nagar,Goyal Textile,clothes,Visit,0.84,https://www.google.com/maps/search/?api=1&query=28.57794%2C77.19479
+Wed,4,1,Sarojini Nagar,Riya Sarees,clothes,Visit,0.84,https://www.google.com/maps/search/?api=1&query=28.57793%2C77.19482
+Wed,5,1,Sarojini Nagar,Sawhney Shoes,shoes,Visit,0.84,https://www.google.com/maps/search/?api=1&query=28.57689%2C77.19621
+Wed,6,1,Sarojini Nagar,Asha Sarees,clothes,Visit,0.77,https://www.google.com/maps/search/?api=1&query=28.57576%2C77.19899
+Wed,7,1,Sarojini Nagar,Khushi Sarees,clothes,Visit,0.77,https://www.google.com/maps/search/?api=1&query=28.57743%2C77.19563
+Wed,8,1,Sarojini Nagar,Oshonik Vision (International) Pvt. Ltd.,clothes,Visit,0.77,https://www.google.com/maps/search/?api=1&query=28.57925%2C77.19487
+Wed,9,1,Sarojini Nagar,Rahul Suit Emporium,clothes,Visit,0.77,https://www.google.com/maps/search/?api=1&query=28.57434%2C77.1968
+Wed,10,1,Sarojini Nagar,Meera Sarees,clothes,"Call, then visit",0.65,https://www.google.com/maps/search/?api=1&query=28.57749%2C77.19587
+Wed,11,1,Sarojini Nagar,Abrol Sons,clothes,"Call, then visit",0.61,https://www.google.com/maps/search/?api=1&query=28.57761%2C77.19629
+Wed,12,1,Sarojini Nagar,Mamey Di Hatti,clothes,"Call, then visit",0.61,https://www.google.com/maps/search/?api=1&query=28.57698%2C77.19622
+Wed,13,1,Sarojini Nagar,Bhanu Garments,clothes,"Call, then visit",0.6,https://www.google.com/maps/search/?api=1&query=28.57763%2C77.19455
+Wed,14,1,Sarojini Nagar,Santosh Garments,clothes,"Call, then visit",0.6,https://www.google.com/maps/search/?api=1&query=28.5777%2C77.19497
+Wed,15,1,Sarojini Nagar,Shoes Style,clothes,"Call, then visit",0.58,https://www.google.com/maps/search/?api=1&query=28.57785%2C77.19625
+Wed,16,1,Sarojini Nagar,Tavish,clothes,"Call, then visit",0.56,https://www.google.com/maps/search/?api=1&query=28.57726%2C77.19631
+Wed,17,1,Sarojini Nagar,Roopsaree Emporium,clothes,"Call, then visit",0.54,https://www.google.com/maps/search/?api=1&query=28.57798%2C77.19595
+Wed,18,1,Sarojini Nagar,DNG Gents Wear,clothes,"Call, then visit",0.51,https://www.google.com/maps/search/?api=1&query=28.57673%2C77.19633
+Wed,19,1,Sarojini Nagar,Gopal's Fashion Hub,clothes,"Call, then visit",0.5,https://www.google.com/maps/search/?api=1&query=28.57765%2C77.19683
+Wed,20,1,Sarojini Nagar,Madhukar Shukla Shop,clothes,"Call, then visit",0.5,https://www.google.com/maps/search/?api=1&query=28.57633%2C77.19514
+Wed,21,1,Sarojini Nagar,Kaycee Collections,clothes,"Call, then visit",0.49,https://www.google.com/maps/search/?api=1&query=28.5781%2C77.1964
+Wed,22,1,Sarojini Nagar,Chache Di Hatti Pvt. Ltd.,clothes,"Call, then visit",0.48,https://www.google.com/maps/search/?api=1&query=28.57799%2C77.19632
+Wed,23,1,Sarojini Nagar,Sand Castle,clothes,"Call, then visit",0.46,https://www.google.com/maps/search/?api=1&query=28.57713%2C77.19606
+Wed,24,1,Sarojini Nagar,Suhag Saree Centre,clothes,"Call, then visit",0.46,https://www.google.com/maps/search/?api=1&query=28.57717%2C77.19613
+Wed,25,1,Sarojini Nagar,Find Stalk Love,clothes,"Call, then visit",0.42,https://www.google.com/maps/search/?api=1&query=28.57668%2C77.19657
+Wed,26,1,Sarojini Nagar,J. K. Collections,clothes,"Call, then visit",0.41,https://www.google.com/maps/search/?api=1&query=28.57791%2C77.19475
+Wed,27,1,Sarojini Nagar,Chawla Footwear,shoes,"Call, then visit",0.38,https://www.google.com/maps/search/?api=1&query=28.57576%2C77.19602
+Wed,28,1,Sarojini Nagar,Samysha,clothes,"Call, then visit",0.37,https://www.google.com/maps/search/?api=1&query=28.5779%2C77.19614
+Wed,29,1,Sarojini Nagar,Pritam Fabrics,clothes,"Call, then visit",0.27,https://www.google.com/maps/search/?api=1&query=28.57591%2C77.19665
+Wed,30,2,Janpath,KCS Kashmir Shawl Emporium,clothes,Visit,0.97,https://www.google.com/maps/search/?api=1&query=28.62672%2C77.21915
+Wed,31,2,Janpath,Pure Panjabi Since 1469,clothes,Visit,0.96,https://www.google.com/maps/search/?api=1&query=28.62955%2C77.21934
+Wed,32,2,Janpath,Mohan Garments,clothes,Visit,0.91,https://www.google.com/maps/search/?api=1&query=28.62706%2C77.21907
+Wed,33,2,Janpath,Swadeshi Saree House,clothes,Visit,0.89,https://www.google.com/maps/search/?api=1&query=28.62797%2C77.21929
+Wed,34,2,Janpath,Fashion Craft,clothes,Visit,0.83,https://www.google.com/maps/search/?api=1&query=28.62774%2C77.21931
+Wed,35,2,Janpath,House Of Scarves,bags,Visit,0.82,https://www.google.com/maps/search/?api=1&query=28.62814%2C77.21922
+Wed,36,2,Janpath,Nashala,clothes,Visit,0.77,https://www.google.com/maps/search/?api=1&query=28.62984%2C77.22005
+Wed,37,2,Janpath,White House,clothes,"Call, then visit",0.58,https://www.google.com/maps/search/?api=1&query=28.62751%2C77.21926
+Wed,38,2,Janpath,Bliss Of Wellness,bags,"Call, then visit",0.56,https://www.google.com/maps/search/?api=1&query=28.62872%2C77.21886
+Wed,39,2,Janpath,Kailas Carpet Co.,clothes,"Call, then visit",0.5,https://www.google.com/maps/search/?api=1&query=28.6297%2C77.2205
+Wed,40,2,Janpath,Novelty Shoes,shoes,"Call, then visit",0.42,https://www.google.com/maps/search/?api=1&query=28.62868%2C77.21872
+Wed,41,2,Janpath,Hira Lal Bros,clothes,"Call, then visit",0.39,https://www.google.com/maps/search/?api=1&query=28.62943%2C77.21938
+Thu,1,1,Raghubir Nagar,Luxury D'Allure | Retail | Shoes Watches Belts Wallets |,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.64761%2C77.11034
+Thu,2,1,Raghubir Nagar,Studio Sahiba,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.65338%2C77.11442
+Thu,3,1,Raghubir Nagar,Wyott Jeans,clothes,Visit,0.72,https://www.google.com/maps/search/?api=1&query=28.65264%2C77.10394
+Thu,4,1,Raghubir Nagar,Jean's manufacture Delhi,clothes,"Call, then visit",0.59,https://www.google.com/maps/search/?api=1&query=28.65278%2C77.10507
+Thu,5,1,Raghubir Nagar,Chabbra 555,clothes,"Call, then visit",0.57,https://www.google.com/maps/search/?api=1&query=28.65307%2C77.1148
+Thu,6,1,Raghubir Nagar,Abr Garments Delhi,clothes,"Call, then visit",0.56,https://www.google.com/maps/search/?api=1&query=28.6533%2C77.10553
+Thu,7,1,Raghubir Nagar,Dua Shoe Company,shoes,"Call, then visit",0.56,https://www.google.com/maps/search/?api=1&query=28.64995%2C77.11237
+Thu,8,1,Raghubir Nagar,R.king nutrition,clothes,"Call, then visit",0.55,https://www.google.com/maps/search/?api=1&query=28.6526%2C77.11162
+Thu,9,1,Raghubir Nagar,Baba Collection,clothes,"Call, then visit",0.53,https://www.google.com/maps/search/?api=1&query=28.65501%2C77.11364
+Thu,10,1,Raghubir Nagar,Kashyap Design,clothes,"Call, then visit",0.53,https://www.google.com/maps/search/?api=1&query=28.64844%2C77.11079
+Thu,11,1,Raghubir Nagar,London Boy,clothes,"Call, then visit",0.53,https://www.google.com/maps/search/?api=1&query=28.65486%2C77.11369
+Thu,12,1,Raghubir Nagar,Shri Shyam_Balaji_ Garments,clothes,"Call, then visit",0.44,https://www.google.com/maps/search/?api=1&query=28.65238%2C77.10582
+Thu,13,1,Raghubir Nagar,AS2 Jeans,clothes,"Call, then visit",0.43,https://www.google.com/maps/search/?api=1&query=28.65231%2C77.10565
+Thu,14,1,Raghubir Nagar,Rk fashion hub,clothes,"Call, then visit",0.34,https://www.google.com/maps/search/?api=1&query=28.65091%2C77.11293
+Thu,15,1,Raghubir Nagar,God of Luxury,clothes,"Call, then visit",0.31,https://www.google.com/maps/search/?api=1&query=28.65326%2C77.11086
+Thu,16,1,Raghubir Nagar,Kumar Clothing,clothes,"Call, then visit",0.24,https://www.google.com/maps/search/?api=1&query=28.6492%2C77.10997
+Thu,17,1,Raghubir Nagar,Kapda,clothes,Visit,0.48,https://www.google.com/maps/search/?api=1&query=28.65129%2C77.10614
+Thu,18,1,Raghubir Nagar,Shree Ganesh Cloth House,clothes,"Call, then visit",0.23,https://www.google.com/maps/search/?api=1&query=28.6535%2C77.11335
+Thu,19,1,Raghubir Nagar,Limitation,clothes,Visit,0.47,https://www.google.com/maps/search/?api=1&query=28.6516%2C77.10529
+Thu,20,1,Raghubir Nagar,Vicky Collection,clothes,"Call, then visit",0.22,https://www.google.com/maps/search/?api=1&query=28.65196%2C77.1147
+Thu,21,2,Tank Road,Star Surplus Garments,clothes,Visit,0.86,https://www.google.com/maps/search/?api=1&query=28.65143%2C77.182
+Thu,22,2,Tank Road,ZONE HOOK,clothes,Visit,0.89,https://www.google.com/maps/search/?api=1&query=28.65056%2C77.18351
+Thu,23,2,Tank Road,"Bafila Jeans, Bafila Fashions Private Limited",bags,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.64937%2C77.18386
+Thu,24,2,Tank Road,Henry Hills,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.65245%2C77.18272
+Thu,25,2,Tank Road,Arizone Jeans,clothes,"Call, then visit",0.54,https://www.google.com/maps/search/?api=1&query=28.6506%2C77.18151
+Thu,26,3,Azad Market,FMK Hosiery,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.66345%2C77.20997
+Thu,27,3,Azad Market,"Divya Tradings - Rakhi, Holi Colours, Water Guns/ Pichkaries, Diwali Guns",bags,"Call, then visit",0.71,https://www.google.com/maps/search/?api=1&query=28.66302%2C77.21057
+Thu,28,3,Azad Market,Capital Canvas Co.,clothes,"Call, then visit",0.63,https://www.google.com/maps/search/?api=1&query=28.66315%2C77.21134
+Thu,29,3,Azad Market,Branded sports shoes whole sell supplier in delhi,shoes,"Call, then visit",0.59,https://www.google.com/maps/search/?api=1&query=28.66467%2C77.20797
+Thu,30,3,Azad Market,ZOYA suits collection,clothes,"Call, then visit",0.57,https://www.google.com/maps/search/?api=1&query=28.66446%2C77.20962
+Thu,31,3,Azad Market,Sachdeva Canvas Store,clothes,"Call, then visit",0.54,https://www.google.com/maps/search/?api=1&query=28.66415%2C77.20882
+Thu,32,3,Azad Market,Sodhi Disposal Store,clothes,"Call, then visit",0.5,https://www.google.com/maps/search/?api=1&query=28.66301%2C77.21145
+Thu,33,3,Azad Market,Rivaaj Boutique,clothes,"Call, then visit",0.46,https://www.google.com/maps/search/?api=1&query=28.66199%2C77.20845
+Thu,34,3,Azad Market,A-One Plastics,bags,"Call, then visit",0.33,https://www.google.com/maps/search/?api=1&query=28.66201%2C77.20888
+Thu,35,3,Azad Market,Dolphin Sports Wear,shoes,Visit,0.56,https://www.google.com/maps/search/?api=1&query=28.66426%2C77.20948
+Thu,36,3,Azad Market,Khurana Canvas Store,bags,"Call, then visit",0.31,https://www.google.com/maps/search/?api=1&query=28.66377%2C77.20959
+Thu,37,3,Azad Market,RAFIA LUXE,clothes,"Call, then visit",0.28,https://www.google.com/maps/search/?api=1&query=28.66299%2C77.21171
+Thu,38,3,Azad Market,AnjaliCollection89,clothes,Visit,0.31,https://www.google.com/maps/search/?api=1&query=28.66462%2C77.2084
+Fri,1,1,South Extension,Vintage Shades,clothes,"Call, then visit",0.59,https://www.google.com/maps/search/?api=1&query=28.5695%2C77.2204
+Fri,2,1,South Extension,Vansons,shoes,Visit,0.97,https://www.google.com/maps/search/?api=1&query=28.56801%2C77.22021
+Fri,3,1,South Extension,Ahujasons,clothes,Visit,0.96,https://www.google.com/maps/search/?api=1&query=28.56793%2C77.21964
+Fri,4,1,South Extension,Ghungat by Shaveta & Anuj,clothes,Visit,0.96,https://www.google.com/maps/search/?api=1&query=28.5681%2C77.21948
+Fri,5,1,South Extension,Kapoor Watch Company - Service Center,clothes,Visit,0.95,https://www.google.com/maps/search/?api=1&query=28.56841%2C77.21755
+Fri,6,1,South Extension,Pall Mall,clothes,Visit,0.95,https://www.google.com/maps/search/?api=1&query=28.56792%2C77.22033
+Fri,7,1,South Extension,Arjun Lounge Studio,clothes,"Call, then visit",0.73,https://www.google.com/maps/search/?api=1&query=28.57004%2C77.21968
+Fri,8,2,Chandni Chowk,Heer Ji Textile,clothes,Visit,0.99,https://www.google.com/maps/search/?api=1&query=28.65336%2C77.22854
+Fri,9,2,Chandni Chowk,House of Surya,clothes,Visit,0.99,https://www.google.com/maps/search/?api=1&query=28.65445%2C77.22864
+Fri,10,2,Chandni Chowk,Brijraj fashion private limited -wholesale,clothes,Visit,0.98,https://www.google.com/maps/search/?api=1&query=28.65551%2C77.22927
+Fri,11,2,Chandni Chowk,Chhabra International,clothes,Visit,0.98,https://www.google.com/maps/search/?api=1&query=28.65605%2C77.23412
+Fri,12,2,Chandni Chowk,Jindal Saree Centre Pvt. Ltd.,clothes,Visit,0.98,https://www.google.com/maps/search/?api=1&query=28.65332%2C77.22769
+Fri,13,2,Chandni Chowk,Meenu Textiles,clothes,Visit,0.98,https://www.google.com/maps/search/?api=1&query=28.65706%2C77.2266
+Fri,14,2,Chandni Chowk,Sri Ram and Son,clothes,Visit,0.98,https://www.google.com/maps/search/?api=1&query=28.65638%2C77.22763
+Fri,15,2,Chandni Chowk,Kanchan Fashion Private Limited,clothes,Visit,0.97,https://www.google.com/maps/search/?api=1&query=28.65586%2C77.22748
+Fri,16,2,Chandni Chowk,M/s KAKOO SHAH UTTAM CHAND,clothes,Visit,0.96,https://www.google.com/maps/search/?api=1&query=28.65622%2C77.22795
+Fri,17,2,Chandni Chowk,OOS,clothes,Visit,0.96,https://www.google.com/maps/search/?api=1&query=28.65458%2C77.22784
+Fri,18,2,Chandni Chowk,AKDK Jain,clothes,Visit,0.95,https://www.google.com/maps/search/?api=1&query=28.65849%2C77.22853
+Fri,19,2,Chandni Chowk,Ganpati textiles,clothes,Visit,0.95,https://www.google.com/maps/search/?api=1&query=28.65999%2C77.22871
+Fri,20,2,Chandni Chowk,Mahawar Bros,clothes,Visit,0.95,https://www.google.com/maps/search/?api=1&query=28.65656%2C77.22559
+Fri,21,2,Chandni Chowk,Sudhir Bhai Saree Wala,clothes,Visit,0.95,https://www.google.com/maps/search/?api=1&query=28.65667%2C77.22846
+Fri,22,2,Chandni Chowk,Brijraj Fashion Private Limited,clothes,Visit,0.94,https://www.google.com/maps/search/?api=1&query=28.65453%2C77.22814
+Fri,23,2,Chandni Chowk,Kamal Bhai Saree Sangam,clothes,Visit,0.94,https://www.google.com/maps/search/?api=1&query=28.65632%2C77.22934
+Fri,24,2,Chandni Chowk,Narang Sarees,clothes,Visit,0.94,https://www.google.com/maps/search/?api=1&query=28.65498%2C77.22738
+Fri,25,2,Chandni Chowk,Arun Vastra Bhandar Private Limited,clothes,Visit,0.93,https://www.google.com/maps/search/?api=1&query=28.65366%2C77.22829
+Fri,26,2,Chandni Chowk,Shree Ganesh Fashions,clothes,Visit,0.93,https://www.google.com/maps/search/?api=1&query=28.65777%2C77.22867
+Fri,27,2,Chandni Chowk,Wedding Collection,clothes,Visit,0.93,https://www.google.com/maps/search/?api=1&query=28.65625%2C77.23069
+Fri,28,2,Chandni Chowk,GB Lightgear (JIA Light),bags,Visit,0.92,https://www.google.com/maps/search/?api=1&query=28.65737%2C77.23458
+Fri,29,2,Chandni Chowk,Keshav Fashions,clothes,Visit,0.92,https://www.google.com/maps/search/?api=1&query=28.65589%2C77.23106
+Fri,30,2,Chandni Chowk,Lakshmi Varsha Kids Wear,clothes,Visit,0.92,https://www.google.com/maps/search/?api=1&query=28.65483%2C77.22717
+Fri,31,2,Chandni Chowk,Madan Fashion Sarees,clothes,Visit,0.92,https://www.google.com/maps/search/?api=1&query=28.65247%2C77.22831
+Fri,32,2,Chandni Chowk,Novelty Creation,clothes,Visit,0.92,https://www.google.com/maps/search/?api=1&query=28.65618%2C77.23147
+Fri,33,2,Chandni Chowk,"Sanjeevani Sarees, Gown & Lehenga House",clothes,Visit,0.91,https://www.google.com/maps/search/?api=1&query=28.65387%2C77.22845
+Fri,34,2,Chandni Chowk,Savya Couture,clothes,Visit,0.91,https://www.google.com/maps/search/?api=1&query=28.65429%2C77.22785
+Sat,1,1,Shahpur Jat,Dmodot,shoes,Visit,0.94,https://www.google.com/maps/search/?api=1&query=28.54912%2C77.21358
+Sat,2,1,Shahpur Jat,Vyomn By Ritu And Vishal,clothes,Visit,0.92,https://www.google.com/maps/search/?api=1&query=28.54897%2C77.21264
+Sat,3,1,Shahpur Jat,Bhavya Bhasin Couture - Men's Wear Designer,clothes,Visit,0.9,https://www.google.com/maps/search/?api=1&query=28.5494%2C77.21363
+Sat,4,1,Shahpur Jat,NEEDLEDUST,shoes,Visit,0.9,https://www.google.com/maps/search/?api=1&query=28.54928%2C77.21367
+Sat,5,1,Shahpur Jat,Om Creation,clothes,Visit,0.89,https://www.google.com/maps/search/?api=1&query=28.55129%2C77.21249
+Sat,6,1,Shahpur Jat,Digi Media Hub,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.54999%2C77.21551
+Sat,7,1,Shahpur Jat,Just 3 Preety,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.54878%2C77.21136
+Sat,8,1,Shahpur Jat,Mayori Conscious Clothing - Women's Clothing Store,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.54939%2C77.21243
+Sat,9,1,Shahpur Jat,Perfectious,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.54878%2C77.21096
+Sat,10,1,Shahpur Jat,Poochki,clothes,Visit,0.84,https://www.google.com/maps/search/?api=1&query=28.54704%2C77.21452
+Sat,11,1,Shahpur Jat,Rang by Manjula Soni,clothes,Visit,0.84,https://www.google.com/maps/search/?api=1&query=28.54927%2C77.21334
+Sat,12,1,Shahpur Jat,Zazu,clothes,Visit,0.84,https://www.google.com/maps/search/?api=1&query=28.54784%2C77.2115
+Sat,13,1,Shahpur Jat,Artimen,shoes,Visit,0.83,https://www.google.com/maps/search/?api=1&query=28.5496%2C77.21557
+Sat,14,1,Shahpur Jat,Anjali Sahni,clothes,Visit,0.8,https://www.google.com/maps/search/?api=1&query=28.5495%2C77.21534
+Sat,15,1,Shahpur Jat,Second Floor Studio,clothes,Visit,0.78,https://www.google.com/maps/search/?api=1&query=28.54861%2C77.21305
+Sat,16,2,Lajpat Nagar,Sindhi Shopping Square - Toys | Fancy Stationery | Birthday Gifts | Return Favours | Infant Clothing | Women Footwear,shoes,Visit,0.99,https://www.google.com/maps/search/?api=1&query=28.56832%2C77.24219
+Sat,17,2,Lajpat Nagar,Lucky Silk Store,clothes,Visit,0.92,https://www.google.com/maps/search/?api=1&query=28.56967%2C77.24115
+Sat,18,2,Lajpat Nagar,Teji's Menz Oufit,clothes,Visit,0.92,https://www.google.com/maps/search/?api=1&query=28.57068%2C77.23957
+Sat,19,2,Lajpat Nagar,The Prakaash Collection,bags,Visit,0.92,https://www.google.com/maps/search/?api=1&query=28.57058%2C77.24104
+Sat,20,2,Lajpat Nagar,Kaaj by Jyoti Kapoor,clothes,Visit,0.91,https://www.google.com/maps/search/?api=1&query=28.56986%2C77.2415
+Sat,21,2,Lajpat Nagar,Malhotra's Indian Heritage,clothes,Visit,0.9,https://www.google.com/maps/search/?api=1&query=28.56831%2C77.24223
+Sat,22,2,Lajpat Nagar,Grovers,clothes,Visit,0.89,https://www.google.com/maps/search/?api=1&query=28.56827%2C77.24188
+Sat,23,2,Lajpat Nagar,Dress Like Celebrity,clothes,Visit,0.88,https://www.google.com/maps/search/?api=1&query=28.57074%2C77.24199
+Sat,24,2,Lajpat Nagar,Pahwa Enterprise,clothes,Visit,0.88,https://www.google.com/maps/search/?api=1&query=28.56907%2C77.2411
+Sat,25,2,Lajpat Nagar,Stockk Studio,clothes,Visit,0.88,https://www.google.com/maps/search/?api=1&query=28.56907%2C77.24075
+Sat,26,2,Lajpat Nagar,Meera Sarees,clothes,Visit,0.87,https://www.google.com/maps/search/?api=1&query=28.57015%2C77.24086
+Sat,27,2,Lajpat Nagar,Simran Clothing,clothes,Visit,0.87,https://www.google.com/maps/search/?api=1&query=28.5693%2C77.24275
+Sat,28,2,Lajpat Nagar,Delco Shoes,shoes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.56995%2C77.24167
+Sat,29,2,Lajpat Nagar,Jutties Maker,shoes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.56973%2C77.23979
+Sat,30,2,Lajpat Nagar,Me N Moms Lajpat Nagar,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.56928%2C77.24362
+Sat,31,2,Lajpat Nagar,Nasir Mirza,clothes,Visit,0.85,https://www.google.com/maps/search/?api=1&query=28.56841%2C77.24492
+Sat,32,2,Lajpat Nagar,Boby Textile,clothes,Visit,0.84,https://www.google.com/maps/search/?api=1&query=28.56899%2C77.2412
+Sat,33,2,Lajpat Nagar,Thread Tara Female,clothes,Visit,0.82,https://www.google.com/maps/search/?api=1&query=28.56907%2C77.24075
+Sat,34,2,Lajpat Nagar,Narang Fashions,clothes,Visit,0.77,https://www.google.com/maps/search/?api=1&query=28.56873%2C77.24203
+Sat,35,2,Lajpat Nagar,Sabhyata_Lajpat Nagar,clothes,Visit,0.77,https://www.google.com/maps/search/?api=1&query=28.56904%2C77.24133
+Sat,36,2,Lajpat Nagar,Bajaj & Sons GURUJI CHOLA,clothes,"Call, then visit",0.5,https://www.google.com/maps/search/?api=1&query=28.57009%2C77.24283

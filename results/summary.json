@@ -1,0 +1,242 @@
+{
+  "shops": 6918,
+  "shops_in_markets": 1959,
+  "markets": 28,
+  "closed_monday": 7,
+  "closing_day_unknown": 13,
+  "name_search": {
+    "places": 34,
+    "credit_societies": 28,
+    "shops_that_say_so": 17
+  },
+  "doubtful_piles": [
+    {
+      "shops": 73,
+      "lat": 28.6408,
+      "lon": 77.2357,
+      "confidence": 0.2682
+    }
+  ],
+  "call_first_below": 0.75,
+  "leads_to_call_first": 0.754,
+  "plan": {
+    "signups": 10.14,
+    "days": [
+      {
+        "day": "Mon",
+        "markets": [
+          "Chandni Chowk"
+        ],
+        "leads": 35,
+        "visits": 34.7,
+        "travel": 60.6,
+        "signups": 1.209
+      },
+      {
+        "day": "Tue",
+        "markets": [
+          "Karol Bagh",
+          "Kamla Nagar"
+        ],
+        "leads": 33,
+        "visits": 33.0,
+        "travel": 79.0,
+        "signups": 1.17
+      },
+      {
+        "day": "Wed",
+        "markets": [
+          "Sarojini Nagar",
+          "Janpath"
+        ],
+        "leads": 41,
+        "visits": 28.4,
+        "travel": 63.5,
+        "signups": 3.13
+      },
+      {
+        "day": "Thu",
+        "markets": [
+          "Raghubir Nagar",
+          "Tank Road",
+          "Azad Market"
+        ],
+        "leads": 38,
+        "visits": 24.1,
+        "travel": 112.9,
+        "signups": 2.003
+      },
+      {
+        "day": "Fri",
+        "markets": [
+          "South Extension",
+          "Chandni Chowk"
+        ],
+        "leads": 34,
+        "visits": 33.3,
+        "travel": 74.0,
+        "signups": 1.392
+      },
+      {
+        "day": "Sat",
+        "markets": [
+          "Shahpur Jat",
+          "Lajpat Nagar"
+        ],
+        "leads": 36,
+        "visits": 35.5,
+        "travel": 50.9,
+        "signups": 1.232
+      }
+    ]
+  },
+  "famous": {
+    "signups": 5.82,
+    "days": [
+      {
+        "day": "Mon",
+        "markets": [
+          "Sarojini Nagar"
+        ],
+        "leads": 0,
+        "visits": 0.0,
+        "travel": 34.6,
+        "signups": 0.0
+      },
+      {
+        "day": "Tue",
+        "markets": [
+          "Lajpat Nagar"
+        ],
+        "leads": 38,
+        "visits": 32.2,
+        "travel": 38.8,
+        "signups": 1.173
+      },
+      {
+        "day": "Wed",
+        "markets": [
+          "Karol Bagh"
+        ],
+        "leads": 37,
+        "visits": 31.8,
+        "travel": 56.2,
+        "signups": 1.13
+      },
+      {
+        "day": "Thu",
+        "markets": [
+          "Connaught Place"
+        ],
+        "leads": 37,
+        "visits": 31.8,
+        "travel": 53.0,
+        "signups": 1.107
+      },
+      {
+        "day": "Fri",
+        "markets": [
+          "Chandni Chowk"
+        ],
+        "leads": 35,
+        "visits": 34.7,
+        "travel": 60.6,
+        "signups": 1.303
+      },
+      {
+        "day": "Sat",
+        "markets": [
+          "Kamla Nagar"
+        ],
+        "leads": 36,
+        "visits": 29.7,
+        "travel": 66.7,
+        "signups": 1.105
+      }
+    ]
+  },
+  "famous_right_days": {
+    "signups": 7.98,
+    "days": [
+      {
+        "day": "Mon",
+        "markets": [
+          "Connaught Place"
+        ],
+        "leads": 37,
+        "visits": 31.8,
+        "travel": 53.0,
+        "signups": 1.107
+      },
+      {
+        "day": "Tue",
+        "markets": [
+          "Sarojini Nagar"
+        ],
+        "leads": 31,
+        "visits": 19.5,
+        "travel": 34.6,
+        "signups": 2.16
+      },
+      {
+        "day": "Wed",
+        "markets": [
+          "Lajpat Nagar"
+        ],
+        "leads": 38,
+        "visits": 32.2,
+        "travel": 38.8,
+        "signups": 1.173
+      },
+      {
+        "day": "Thu",
+        "markets": [
+          "Karol Bagh"
+        ],
+        "leads": 37,
+        "visits": 31.8,
+        "travel": 56.2,
+        "signups": 1.13
+      },
+      {
+        "day": "Fri",
+        "markets": [
+          "Chandni Chowk"
+        ],
+        "leads": 35,
+        "visits": 34.7,
+        "travel": 60.6,
+        "signups": 1.303
+      },
+      {
+        "day": "Sat",
+        "markets": [
+          "Kamla Nagar"
+        ],
+        "leads": 36,
+        "visits": 29.7,
+        "travel": 66.7,
+        "signups": 1.105
+      }
+    ]
+  },
+  "needed_chance": 0.0684,
+  "runs": 300,
+  "market_share_of_runs": {
+    "Sarojini Nagar": 1.0,
+    "Chandni Chowk": 1.0,
+    "South Extension": 1.0,
+    "Lajpat Nagar": 1.0,
+    "Janpath": 1.0,
+    "Shahpur Jat": 0.95,
+    "Raghubir Nagar": 0.94,
+    "Azad Market": 0.937,
+    "Tank Road": 0.843,
+    "Karol Bagh": 0.633,
+    "Kamla Nagar": 0.613,
+    "Greater Kailash M Block": 0.153,
+    "Connaught Place": 0.147,
+    "Rajouri Garden": 0.107,
+    "Gandhi Nagar": 0.073
+  }
+}

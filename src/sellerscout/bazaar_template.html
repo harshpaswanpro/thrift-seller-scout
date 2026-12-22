@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thrift Seller Scout: six days in Delhi's markets</title>
+<meta name="description" content="Scout Delhi's markets for six days, knock on shutters and get sellers live. Built on real listings of independent shops.">
+<style>
+:root{--wall:#cfe0e9;--pale:#eef5f8;--ink:#1b2140;--soft:#4a5272;--blue:#2443b0;--deep:#172c7a;--gold:#f6b02c;--live:#c4124b;--line:#9fb9c8;
+--sign:Haettenschweiler,"Arial Narrow Bold","Roboto Condensed","Arial Narrow",Impact,sans-serif;--body:"Segoe UI",system-ui,-apple-system,Roboto,"Noto Sans",sans-serif;--hindi:"Nirmala UI","Noto Sans Devanagari","Kohinoor Devanagari",Mangal,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.5 var(--body)}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--live);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:18px 20px 60px}
+h1{font:400 clamp(38px,6vw,68px)/.95 var(--sign);margin:0;letter-spacing:.5px;color:var(--deep)}
+h2{font:400 34px/1.05 var(--sign);margin:0 0 8px;letter-spacing:.4px;color:var(--deep)}
+.lead{max-width:62ch;margin:8px 0 16px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;background:var(--deep);color:#fff;padding:10px 16px;border-radius:6px 6px 0 0}
+.days{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.days li{padding:3px 9px;border-radius:3px;font-size:14px;color:#c3cdf0}
+.days li.now{background:var(--gold);color:var(--ink);font-weight:600}
+.days li.done{text-decoration:line-through}
+.clock{font:400 30px/1 var(--sign);letter-spacing:1px;min-width:4.2em}
+.left{flex:1;min-width:120px;height:8px;background:#ffffff2e;border-radius:4px;overflow:hidden}
+.left i{display:block;height:100%;background:var(--gold);width:100%}
+.got b{font:700 25px/1 var(--body);color:var(--gold);margin-right:5px}
+.game{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);background:var(--pale);border-radius:0 0 6px 6px;overflow:hidden}
+.map{position:relative;aspect-ratio:1/.98;background:#dfebf1;overflow:hidden}
+.map canvas{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;transform:translate(-50%,-50%);border:2px solid #fff;background:var(--blue);border-radius:50%;padding:0;min-width:0}
+.pin::after{content:"";position:absolute;inset:-9px}
+.pin:hover,.pin.sel{background:var(--gold);z-index:3}
+.pin.shut{background:#8d97a8}
+.tag{position:absolute;font-size:12.5px;line-height:1.1;white-space:nowrap;pointer-events:none;color:var(--ink);text-shadow:0 0 3px #dfebf1,0 0 3px #dfebf1,0 0 3px #dfebf1;z-index:2}
+.tag.sel{font-weight:700;z-index:4;background:var(--gold);padding:2px 5px;border-radius:2px;text-shadow:none}
+.me{position:absolute;width:20px;height:20px;margin:-10px;border-radius:50%;background:var(--live);border:4px solid #fff;z-index:5;pointer-events:none}
+.side{padding:18px 20px;display:flex;flex-direction:column;min-width:0;min-height:560px}
+.side h2{margin:0}
+.say{margin:4px 0 12px;min-height:3em}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.go{background:var(--live);color:#fff;border:0;border-radius:4px;padding:10px 16px;font-weight:600}
+.alt{background:none;border:2px solid var(--blue);color:var(--deep);border-radius:4px;padding:8px 14px;font-weight:600}
+.go:disabled,.alt:disabled{opacity:.45;cursor:default}
+.pick{width:100%;padding:9px;border:2px solid var(--line);border-radius:4px;background:#fff;margin-bottom:10px}
+.street{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 8px;align-content:start}
+.shop{position:relative;border:0;padding:0;background:#fff;aspect-ratio:1/1.12;overflow:hidden;border-radius:3px 3px 0 0;border-bottom:5px solid #7f93a3;text-align:center}
+.shop .awn{position:absolute;inset:0 0 auto;height:15%;background:repeating-linear-gradient(90deg,var(--gold) 0 12px,#fff 12px 24px);z-index:3}
+.shop[data-k=shoes] .awn{background:repeating-linear-gradient(90deg,#1c8a80 0 12px,#fff 12px 24px)}
+.shop[data-k=bags] .awn{background:repeating-linear-gradient(90deg,#b03c86 0 12px,#fff 12px 24px)}
+.shop .in{position:absolute;inset:15% 0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:13px;line-height:1.2;padding:4px;color:var(--soft)}
+.shop .in svg{width:46%;margin-bottom:3px}
+.shop .roll{position:absolute;inset:15% 0 0;background:repeating-linear-gradient(180deg,var(--blue) 0 7px,#1b3694 7px 9px);color:#fff;transition:transform .45s ease-in;display:flex;flex-direction:column;justify-content:center;align-items:center;z-index:2;line-height:1.15}
+.shop .roll b{font:700 19px/1.25 var(--hindi)}
+.shop .roll span{font-size:12.5px;background:#142a78;padding:1px 6px;border-radius:2px;margin-top:4px}
+.shop.up .roll{transform:translateY(-91%)}
+.shop.up{cursor:default}
+.shop.yes .in{background:#fde3ec;color:var(--live);font-weight:700}
+.street.shut .roll b{font-size:23px}
+.wall{background:var(--ink);color:#fff;padding:12px 16px;flex:1}
+.west{display:flex;flex-direction:column;min-width:0}
+.wall p{margin:0 0 8px;color:#c8cee2;font-size:14.5px}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;min-height:92px}
+[hidden]{display:none!important}
+.tile{width:66px;height:92px;border-radius:7px;background:linear-gradient(#34406e,#232b50);position:relative;padding:5px;font-size:12px;text-align:center}
+.tile em{position:absolute;left:5px;top:5px;font-style:normal;background:var(--live);font-size:10.5px;font-weight:700;padding:0 4px;border-radius:2px}
+.tile svg{width:34px;margin:19px auto 1px;display:block}
+.end{display:none;background:var(--gold);padding:14px 16px;border-radius:4px}
+.end.on{display:block}
+.end h2{color:var(--ink)}
+.cal{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+.cal th,.cal td{text-align:left;padding:5px 10px 5px 0;line-height:1.3;border-bottom:1px solid #0003;vertical-align:top}
+section{margin-top:52px;max-width:860px}
+section p{max-width:66ch;margin:0 0 12px}
+.signs{display:flex;flex-wrap:wrap;gap:5px;margin:14px 0}
+.signs span{width:58px;height:30px;display:grid;place-items:center;font-size:12px;background:#aebfca;color:var(--ink);border-radius:2px}
+.signs span.y{background:var(--gold);font-weight:700}
+.bars{display:grid;grid-template-columns:max-content 1fr;gap:8px 14px;align-items:center;margin:14px 0}
+.bars div{height:28px;background:#8fa9ba;border-radius:0 4px 4px 0;position:relative}
+.bars div.us{background:var(--blue)}
+.bars div b{position:absolute;left:100%;margin-left:8px;line-height:28px}
+.try{background:var(--pale);padding:16px 18px;border-radius:6px}
+.try input{width:100%;accent-color:var(--live)}
+.try output{font-weight:700}
+ul{padding-left:20px;max-width:66ch}
+a{color:var(--deep)}
+footer{margin-top:48px;font-size:14.5px;color:var(--soft)}
+@media(max-width:820px){.game{grid-template-columns:minmax(0,1fr)}.wrap{padding:14px 12px 40px}.side{padding:14px 12px;min-height:0}.west{display:contents}.map{order:1}.side{order:2}.wall{order:3}.street{gap:10px 6px}.shop .roll b{font-size:16px}.shop .roll span{font-size:11.5px;padding:1px 3px}.shop .in{font-size:12px}.bars{grid-template-columns:minmax(0,1fr)}.bars div{max-width:80%}.bars span{margin-bottom:-6px}.days li{padding:3px 6px}}
+@media(prefers-reduced-motion:reduce){.shop .roll{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Six days. One metro card. Find the sellers.</h1>
+<p class="lead">You scout second-hand and surplus sellers for a live auction app in Delhi. Pick a market, travel there and knock on shutters. Every shop here is a real listing, but its reply is a roll of the dice.</p>
+
+<div class="bar">
+<ol class="days" id="days"></ol>
+<div class="clock" id="clock"></div>
+<div class="left" role="img" aria-label="Time left today"><i id="left"></i></div>
+<div class="got"><b id="got">0</b><span id="gotw">live sellers</span></div>
+</div>
+<div class="game">
+<div class="west"><div class="map" id="map"><canvas id="dots" aria-hidden="true"></canvas></div>
+<div class="wall"><p>Sellers you sign up go live here. The bids are pretend.</p><div class="tiles" id="tiles"></div></div></div>
+<div class="side">
+<h2 id="title"></h2>
+<p class="say" id="say" aria-live="polite"></p>
+<select class="pick" id="pick" aria-label="Choose a market"></select>
+<div class="acts" id="acts"></div>
+<div class="street" id="street"></div>
+<div class="end" id="end"></div>
+</div>
+</div>
+
+<section>
+<h2>Searching for “thrift” finds the wrong people</h2>
+<p id="t1"></p>
+<div class="signs" id="signs"></div>
+<p id="t1b"></p>
+</section>
+<section>
+<h2>The closing day matters as much as the clever route</h2>
+<p>Many of the most famous markets close on Monday, and others on Sunday. These are the expected sign-ups for three ways to spend the same six days.</p>
+<div class="bars" id="bars"></div>
+<p id="t2"></p>
+</section>
+<section>
+<h2>Ring first, unless the map is sure</h2>
+<p>The map gives each shop a chance that it still exists. A call takes 3 minutes and a visit takes 12, so a doubtful shop is worth a call before you walk over.</p>
+<div class="try"><label>The map is <output id="so"></output> sure that this shop exists<input type="range" id="sure" min="20" max="100" value="55"></label><p id="st" style="margin:8px 0 0"></p></div>
+</section>
+<section>
+<h2>How often must a shop say yes?</h2>
+<p>I guessed how often a shop agrees, so do not trust the sign-up totals on this page. This question needs no guess: a Zoop job advert asks for 50 new sellers a month. With this week's visits, what share of open shops has to agree?</p>
+<div class="try"><label>If <output id="yo"></output> of open shops agree<input type="range" id="yes" min="1" max="20" step="0.5" value="4"></label><p id="yt" style="margin:8px 0 0"></p></div>
+</section>
+<section>
+<h2>What the map cannot see</h2>
+<ul>
+<li>Street sellers. Reporters describe Ghoda Mandi in West Delhi, a used-clothes market that starts around 4 am and ends by about 11 am. It is not in the data, so go and look.</li>
+<li>What a shop really sells. “Clothes” may mean new or used.</li>
+<li>Closing days for 13 of the 28 markets. The plan counts them as open six days in seven. Ask first.</li>
+<li>Real travel times. Trips are worked out from straight-line distance.</li>
+</ul>
+</section>
+<footer>
+<p>Built by Harsh Paswan as a portfolio project with help from AI tools. Not connected to Zoop. <a href="https://github.com/harshpaswanpro/thrift-seller-scout">Code, sources and the visit list</a>.</p>
+<p>Shop listings: <a href="https://overturemaps.org">Overture Maps Foundation</a>, December 2026 release, with sources listed in the project. Shops are not named on this page because their replies here are invented.</p>
+</footer>
+</div>
+<script>
+const D=/*DATA*/null;
+const $=id=>document.getElementById(id),calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const C=D.cfg,DAY=C.day,M=D.markets.map((m,i)=>({i,name:m[0],lat:m[1],lon:m[2],closed:m[3],used:m[4],shops:D.stalls[i]}));
+const FULL={Mon:"Monday",Tue:"Tuesday",Wed:"Wednesday",Thu:"Thursday",Fri:"Friday",Sat:"Saturday",Sun:"Sunday"};
+const HINDI={clothes:"कपड़े",shoes:"जूते",bags:"बैग"},ENG={clothes:"Clothes",shoes:"Shoes",bags:"Bags"};
+const ART={clothes:"M8 4l5 3h6l5-3 6 6-5 5-2-2v15H9V13l-2 2-5-5z",shoes:"M3 9l6 2 5 7 13 3c2 1 3 3 3 5H3z",bags:"M5 11h22l2 17H3zM11 11c0-8 10-8 10 0h-2c0-5-6-5-6 0z"};
+const art=(k,c)=>`<svg viewBox="0 0 32 32" aria-hidden="true"><path d="${ART[k]}" fill="${c}"/></svg>`;
+const sleep=ms=>new Promise(r=>setTimeout(r,calm?0:ms)),pct=v=>Math.round(v*100)+"%";
+let S,token=0;
+
+/* ---------- map ---------- */
+const box={w:77.005,e:77.345,s:28.465,n:28.735};
+const px=(lon,lat)=>[(lon-box.w)/(box.e-box.w)*100,(box.n-lat)/(box.n-box.s)*100];
+function paintDots(){
+ const c=$("dots"),r=c.getBoundingClientRect(),k=devicePixelRatio||1;c.width=r.width*k;c.height=r.height*k;
+ const g=c.getContext("2d");g.scale(k,k);g.fillStyle="#7fa3b8";
+ for(const [lon,lat,n] of D.glow){const [x,y]=px(lon,lat);g.globalAlpha=Math.min(.85,.2+Math.log10(n)/3.4);g.beginPath();g.arc(x*r.width/100,y*r.height/100,Math.min(5.2,.8+Math.log10(n)*1.7)*r.width/600,0,7);g.fill()}
+}
+function placeTags(){
+ const r=$("map").getBoundingClientRect(),used=[];
+ const order=[...M].sort((a,b)=>b.used-a.used||b.shops.length-a.shops.length);
+ for(const m of order){const t=m.tag;t.style.display="";const [x,y]=px(m.lon,m.lat),X=x*r.width/100,Y=y*r.height/100,w=t.offsetWidth,h=14;
+  let done=false;
+  for(const [dx,dy] of [[11,-7],[-11-w,-7],[-w/2,10],[-w/2,-24]]){const b=[X+dx,Y+dy,X+dx+w,Y+dy+h];
+   if(b[0]<2||b[2]>r.width-2||used.some(u=>b[0]<u[2]+3&&b[2]>u[0]-3&&b[1]<u[3]&&b[3]>u[1]))continue;
+   if(M.some(o=>o!==m&&(([ox,oy])=>ox>b[0]-6&&ox<b[2]+6&&oy>b[1]-4&&oy<b[3]+4)((p=>[p[0]*r.width/100,p[1]*r.height/100])(px(o.lon,o.lat)))))continue;
+   t.style.left=b[0]+"px";t.style.top=b[1]+"px";used.push(b);done=true;break}
+  if(!done){t.style.left=(X+w+16>r.width?X-w-18:X+13)+"px";t.style.top=Y-8+"px";t.dataset.hide=1}else if(r.width<480)t.dataset.hide=1;else delete t.dataset.hide}
+ showTags()}
+function showTags(){for(const m of M){const on=S&&S.sel===m.i;m.tag.classList.toggle("sel",on);m.pin.classList.toggle("sel",on);m.tag.style.visibility=on||m.hover||!m.tag.dataset.hide?"visible":"hidden"}}
+function buildMap(){
+ for(const m of M){const b=document.createElement("button");b.className="pin";const [x,y]=px(m.lon,m.lat),d=9+Math.sqrt(m.shops.length)*.75;
+  b.style.cssText=`left:${x}%;top:${y}%;width:${d}px;height:${d}px`;b.setAttribute("aria-label",m.name+", "+m.shops.length+" shops");
+  b.onclick=()=>choose(m.i);b.onmouseenter=()=>{m.hover=1;showTags()};b.onmouseleave=()=>{m.hover=0;showTags()};m.pin=b;
+  const t=document.createElement("span");t.className="tag";t.textContent=m.name;m.tag=t;$("map").append(b,t)}
+ const me=document.createElement("div");me.className="me";me.id="me";$("map").append(me);
+ $("pick").innerHTML='<option value="">Choose a market</option>'+[...M].sort((a,b)=>a.name.localeCompare(b.name)).map(m=>`<option value="${m.i}">${m.name} (${m.shops.length} shops)</option>`).join("");
+ $("pick").onchange=e=>e.target.value!==""&&choose(+e.target.value)}
+function at(i){const p=i<0?C.base:M[i];return px(p.lon,p.lat)}
+function putMe(x,y){$("me").style.left=x+"%";$("me").style.top=y+"%"}
+
+/* ---------- game ---------- */
+function fresh(){
+ token++;
+ const days="Mon Tue Wed Thu Fri Sat Sun".split(" ");
+ S={d:0,t:DAY.minutes,at:-1,sel:null,busy:false,auto:false,over:false,signed:0,odds:0,knocks:0,log:C.week.map(()=>[]),
+  gone:M.map(()=>new Set()),known:M.map(()=>false),
+  shut:M.map(m=>m.closed),batch:[]};
+ // a market with no published day closes on one random day of seven
+ M.forEach((m,i)=>{if(m.closed==="unknown")S.shut[i]=days[Math.floor(Math.random()*7)];m.pin.classList.remove("shut")});
+ $("tiles").innerHTML="";$("end").className="end";$("pick").value="";$("pick").hidden=false;
+ morning()}
+const today=()=>C.week[S.d],closedNow=i=>S.shut[i]===today();
+function bar(){
+ $("days").innerHTML=C.week.map((d,i)=>`<li class="${i===S.d&&!S.over?"now":i<S.d||S.over?"done":""}">${d}</li>`).join("");
+ const m=Math.round(DAY.start*60+DAY.minutes-S.t),h=Math.floor(m/60);
+ $("clock").textContent=((h+11)%12+1)+":"+String(m%60).padStart(2,"0")+(h<12?" am":" pm");
+ $("left").style.width=Math.max(0,S.t/DAY.minutes*100)+"%";$("got").textContent=S.signed;$("gotw").textContent=S.signed===1?"live seller":"live sellers"}
+function say(title,text){$("title").textContent=title;$("say").textContent=text}
+function acts(list){$("acts").innerHTML="";for(const [label,fn,cls,off] of list){const b=document.createElement("button");b.className=cls||"alt";b.textContent=label;b.disabled=!!off;b.onclick=fn;$("acts").append(b)}}
+function morning(){
+ S.at=-1;S.t=DAY.minutes;S.sel=null;S.busy=false;putMe(...at(-1));$("street").innerHTML="";$("pick").value="";M.forEach(m=>m.pin.classList.remove("shut"));
+ say(FULL[today()]+" morning","It is 11 o'clock at the office in Chhatarpur. Where do you go? Bigger dots have more shops.");
+ bar();showTags();
+ acts(S.d===0&&!S.auto?[["Watch the planned week",watch]]:S.auto?[["Stop and play myself",fresh]]:[["Skip to the end of the week",finish]])}
+const trip=(a,b)=>D.trips[a+1][b+1];
+function choose(i){
+ if(S.over||S.busy||S.auto)return;
+ S.sel=i;$("pick").value=i;showTags();
+ if(i===S.at){street();return}
+ const m=M[i],mins=Math.round(trip(S.at,i));$("street").innerHTML="";
+ const left=m.shops.length-S.gone[i].size;
+ say(m.name,`${left} shops to try, ${mins} minutes away.`+(m.used?" Reporters found used clothes on sale here.":"")+(S.known[i]?" "+dayText(m):""));
+ acts([[`Go there (${mins} min)`,()=>go(i),"go",mins>=S.t],["Ask if it is open today (3 min)",()=>ask(i),"alt",S.known[i]||S.t<3],["End the day",nextDay]])}
+function dayText(m){return closedNow(m.i)?"Closed today.":m.closed==="unknown"?"No guide lists its closing day, but it is open today.":"Open today. It closes on "+FULL[m.closed]+"."}
+function ask(i){S.t-=3;S.known[i]=true;if(closedNow(i))M[i].pin.classList.add("shut");bar();choose(i)}
+async function go(i){
+ const my=token,mins=trip(S.at,i);S.busy=true;S.sel=i;showTags();acts([]);$("street").innerHTML="";
+ say("On the way to "+M[i].name,Math.round(mins)+" minutes by metro and auto.");
+ const [a,b]=at(S.at),[c,d]=at(i),t0=S.t,steps=calm?1:S.auto?14:32;
+ for(let k=1;k<=steps;k++){await sleep(18);if(my!==token)return false;putMe(a+(c-a)*k/steps,b+(d-b)*k/steps);S.t=t0-mins*k/steps;bar()}
+ S.at=i;S.busy=false;S.known[i]=true;S.log[S.d].push({i,n:0,y:0,shut:closedNow(i)});
+ if(closedNow(i))M[i].pin.classList.add("shut");
+ street(true);return true}
+function shutter(k,label,sub){return `<span class="awn"></span><span class="in"></span><span class="roll"><b lang="hi">${label}</b><span>${sub}</span></span>`}
+function street(isNew){
+ const i=S.at,m=M[i],box=$("street");box.className="street";
+ if(closedNow(i)){box.classList.add("shut");box.innerHTML=Array.from({length:8},()=>`<div class="shop" data-k="clothes">${shutter("clothes","बंद","Closed")}</div>`).join("");
+  say(m.name+" is closed",m.closed==="unknown"?"No guide lists its day. You have to ask, or find out like this.":`It closes every ${FULL[m.closed]}. The trip here is lost, so pick another market.`);
+  acts([["End the day",nextDay]]);return}
+ if(isNew||!S.batch.length||S.batchAt!==i)deal();
+ draw();
+ say(m.name,"Tap a shutter to knock. The number is how sure the map is that the shop exists. You ring the doubtful ones first.");
+ menu()}
+function menu(){
+ const m=M[S.at],free=m.shops.length-S.gone[S.at].size,least=free?Math.min(...m.shops.filter((_,k)=>!S.gone[S.at].has(k)).map(s=>s[3])):99,can=least<=S.t;
+ if(!can){say(free?"Out of time":"Street finished",free?"No visit fits before 7 pm.":"You have tried every shop here. Move on, or end the day.")}
+ acts([["Work the best doors for an hour",hour,"go",!can],["Walk further on",()=>{deal();draw()},"alt",free<=8],["End the day",nextDay]])}
+function deal(){
+ const i=S.at,free=M[i].shops.map((_,k)=>k).filter(k=>!S.gone[i].has(k));
+ for(let k=free.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[free[k],free[j]]=[free[j],free[k]]}
+ S.batch=free.slice(0,8);S.batchAt=i;S.seen={}}
+function draw(){
+ const i=S.at;$("street").innerHTML="";
+ for(const k of S.batch){const s=M[i].shops[k],kind=D.kinds[s[0]],b=document.createElement("button");b.className="shop";b.dataset.k=kind;b.dataset.n=k;
+  b.innerHTML=shutter(kind,HINDI[kind],pct(s[1])+" sure");b.setAttribute("aria-label",`${ENG[kind]} shop, ${pct(s[1])} sure. Knock`);b.onclick=()=>knock(k,b);$("street").append(b)}}
+function reply(b,kind,res){
+ const T={yes:[art(kind,"#c4124b"),"Live!"],no:[art(kind,"#8a95ad"),"No, thanks"],gone:["","No shop here"],phone:["","No answer"]}[res];
+ b.querySelector(".in").innerHTML=T[0]+`<span>${T[1]}</span>`;b.classList.add("up",res);b.setAttribute("aria-label",ENG[kind]+" shop: "+T[1]);b.disabled=true}
+function knock(k,b){
+ const i=S.at,s=M[i].shops[k],[ki,sure,yes,mins,ring]=s,kind=D.kinds[ki];
+ if(S.gone[i].has(k)||S.over)return null;
+ if(mins>S.t+1e-6){say("Not enough time","That visit would run past 7 pm. Try a shorter one, or end the day.");return null}
+ S.gone[i].add(k);S.knocks++;S.odds+=sure*yes;S.t=Math.max(0,S.t-mins);
+ const there=Math.random()<sure,ok=there&&Math.random()<yes,res=ok?"yes":there?"no":ring?"phone":"gone";
+ const L=S.log[S.d].at(-1);L.n++;
+ if(ok){S.signed++;L.y++;goLive(kind)}
+ if(b)reply(b,kind,res);
+ bar();if(!S.auto&&!S.busy)menu();return res}
+async function hour(){
+ const my=token,i=S.at,stop=Math.max(0,S.t-60);S.busy=true;acts([]);
+ const best=M[i].shops.map((_,k)=>k).filter(k=>!S.gone[i].has(k));let n=0,y=0;
+ for(let p=0;p<best.length&&S.t>stop+4;p+=8){
+  S.batch=best.slice(p,p+8);S.batchAt=i;draw();
+  for(const b of [...$("street").children]){if(M[i].shops[+b.dataset.n][3]>S.t||S.t<=stop+4)continue;
+   const r=knock(+b.dataset.n,b);n++;y+=r==="yes";await sleep(170);if(my!==token)return}
+  if(S.t<=stop+4)break;await sleep(350);if(my!==token)return}
+ S.busy=false;say(M[i].name,`${n} shops in that hour, ${y||"none"} signed up.`);menu()}
+function goLive(kind){
+ const t=document.createElement("div");t.className="tile";let v=80+Math.floor(Math.random()*12)*10;
+ t.innerHTML=`<em>LIVE</em>${art(kind,"#f6b02c")}<span>₹${v}</span>`;$("tiles").append(t);t.v=v}
+if(!calm)setInterval(()=>{const a=$("tiles").children;if(!a.length||document.hidden)return;const t=a[Math.floor(Math.random()*a.length)];if(t.v<900){t.v+=10+10*Math.floor(Math.random()*4);t.lastChild.textContent="₹"+t.v}},420);
+function nextDay(){if(S.busy)return;S.d++;S.batch=[];if(S.d>=C.week.length){S.d=C.week.length-1;finish()}else morning()}
+function finish(){
+ S.over=true;S.busy=false;S.sel=null;bar();showTags();$("street").innerHTML="";$("pick").hidden=true;acts([["Play again",fresh,"go"],["Watch the planned week",watch]]);
+ const Q=D.summary,lost=S.log.flat().filter(x=>x.shut).length,o=S.odds.toFixed(1);
+ say("The week is over",`${S.knocks} shops tried, ${S.signed} signed up.`);
+ const cell=a=>a.length?a.map(x=>M[x.i].name+(x.shut?" (closed)":"")).join(", "):"No visits";
+ $("end").innerHTML=`<h2>${S.signed} live ${S.signed===1?"seller":"sellers"}</h2><p style="margin:0 0 6px">Luck aside, ${S.auto?"this week was":"your route was"} worth <b>${o}</b> sign-ups. The planned week is worth ${Q.plan.signups.toFixed(1)}, and the famous markets with no thought for closing days ${Q.famous.signups.toFixed(1)}.${lost?` ${lost===1?"One trip":lost+" trips"} ended at a closed market.`:""}</p><table class="cal"><tr><th>Day</th><th>${S.auto?"Visited":"You"}</th><th>The plan</th></tr>${C.week.map((d,i)=>`<tr><td>${d}</td><td>${cell(S.log[i])}</td><td>${D.plan[i].steps.map(s=>M[s[0]].name).join(", ")}</td></tr>`).join("")}</table>`;
+ $("end").className="end on"}
+async function watch(){
+ fresh();S.auto=true;const my=token;
+ for(let d=0;d<C.week.length;d++){S.d=d;morning();await sleep(500);if(my!==token)return;
+  for(const [i,list] of D.plan[d].steps){if(!await go(i))return;acts([["Stop and play myself",fresh]]);if(closedNow(i)){await sleep(900);if(my!==token)return;continue}
+   say(M[i].name,`The plan tries ${list.length} ${list.length===1?"shop":"shops"} here, best value per minute first.`);
+   for(let p=0;p<list.length;p+=8){S.batch=list.slice(p,p+8);draw();for(const b of [...$("street").children]){knock(+b.dataset.n,b);await sleep(55);if(my!==token)return}await sleep(330);if(my!==token)return}}}
+ finish()}
+
+/* ---------- findings ---------- */
+function findings(){
+ const Q=D.summary,N=Q.name_search,w=N.places-N.credit_societies;
+ $("t1").textContent=`${N.places} places in Delhi have “thrift” in their name. ${N.credit_societies} of them are co-operative thrift and credit societies, which lend money.`;
+ $("signs").innerHTML=Array.from({length:N.places},(_,i)=>i<N.credit_societies?"<span>Credit</span>":'<span class="y">Other</span>').join("");
+ $("t1b").textContent=`Out of ${Q.shops.toLocaleString("en-IN")} independent fashion shops, only ${N.shops_that_say_so} say thrift, vintage or surplus on the sign. That is less than one day of visits, so the rest have to be found street by street.`;
+ const rows=[["Famous markets, days ignored",Q.famous.signups],["Same markets, right days",Q.famous_right_days.signups],["Planned week",Q.plan.signups]],mx=Q.plan.signups*1.12;
+ $("bars").innerHTML=rows.map(([t,v],i)=>`<span>${t}</span><div class="${i===2?"us":""}" style="width:${v/mx*100}%"><b>${v.toFixed(1)}</b></div>`).join("");
+ const sh=Object.entries(Q.market_share_of_runs).filter(e=>e[1]>=.9).map(e=>e[0]);
+ $("t2").textContent=`Checking the closing day gives half of the gain. Better routes and better doors add the rest. I also redid the plan ${Q.runs} times with different guesses about how often shops agree and how long a visit takes. ${sh.slice(0,-1).join(", ")} and ${sh.at(-1)} were in at least 9 plans out of 10.`;
+ const c=()=>{const v=$("sure").value/100,a=DAY.visit,b=DAY.call+v*DAY.visit;$("so").textContent=pct(v);$("st").textContent=`Walking straight over takes ${a} minutes. Ringing first takes ${b.toFixed(1)} on average. ${Math.abs(a-b)<.05?"It makes no difference.":b<a?"Ring first.":"Just go."}`};
+ $("sure").oninput=c;c();
+ const y=()=>{const v=$("yes").value/100,n=C.goal_per_month*v/Q.needed_chance;$("yo").textContent=(v*100).toFixed(1).replace(".0","")+"%";$("yt").textContent=`That is about ${Math.round(n)} new sellers a month. The goal of ${C.goal_per_month} needs ${(Q.needed_chance*100).toFixed(1)}%, or about 1 open shop in ${Math.round(1/Q.needed_chance)}.`};
+ $("yes").oninput=y;y()}
+buildMap();fresh();findings();paintDots();placeTags();
+addEventListener("resize",()=>{paintDots();placeTags()});
+</script>
+</body>
+</html>

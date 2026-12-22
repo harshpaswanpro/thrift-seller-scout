@@ -154,7 +154,11 @@ class Planner:
         """The same markets, one a day, but in the best order for their closing days."""
         # the markets share no shops, so each market and day can be scored once on its own
         score = {(d, s): self.fixed_week([d], [s])[0]["signups"] for d in days for s in stops}
-        return self.fixed_week(days, list(max(permutations(stops), key=lambda p: sum(score[d, s] for d, s in zip(days, p, strict=True)))))
+
+        def total(order):  # rounded, so that equal orders tie on every machine and the first one wins
+            return round(sum(score[d, s] for d, s in zip(days, order, strict=True)), 6)
+
+        return self.fixed_week(days, list(max(permutations(stops), key=total)))
 
     def report(self, day: str, order, rows: np.ndarray) -> dict:
         return {

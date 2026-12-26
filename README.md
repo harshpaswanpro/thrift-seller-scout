@@ -6,11 +6,15 @@
 
 A planner built on 6,918 real, independent fashion shops, with a game that lets you try to beat it.
 
-### [▶ Play it live](https://harshpaswanpro.github.io/thrift-seller-scout/)
+### [▶ Go to the market](https://harshpaswanpro.github.io/thrift-seller-scout/) · [Open the full game](https://harshpaswanpro.github.io/thrift-seller-scout/tool/)
 
-[![A week of scouting: a closed market, knocking on shutters, then the planned week](assets/week.gif)](https://harshpaswanpro.github.io/thrift-seller-scout/)
+[![A sunny market lane in Delhi with painted shops, awnings and an auto-rickshaw](assets/lane.jpg)](https://harshpaswanpro.github.io/thrift-seller-scout/)
 
-Pick a market, travel there and knock on shutters. Go to Sarojini Nagar on a Monday and every shutter says बंद (closed). The page is one file, [`docs/index.html`](docs/index.html), so it also works offline.
+Walk into the market on the wrong day and every shutter says बंद (closed). The numbers come from the full tool behind it:
+
+[![A week of scouting: a closed market, knocking on shutters, then the planned week](assets/week.gif)](https://harshpaswanpro.github.io/thrift-seller-scout/tool/)
+
+Pick a market, travel there and knock on shutters. Go to Sarojini Nagar on a Monday and every shutter says बंद (closed). The full tool is one file, [`docs/tool/index.html`](docs/tool/index.html), so it also works offline.
 
 ## The answer
 
@@ -105,3 +109,7 @@ Places: [Overture Maps Foundation](https://overturemaps.org), with data from Met
 An independent project, not connected to Zoop or to any shop on the map.
 
 **[See all my projects](https://harshpaswanpro.github.io/)** in one room.
+
+## The 3D place
+
+The entrance page is written with three.js. Its code is in `web/`. Build it with `npm install && npm run build`.

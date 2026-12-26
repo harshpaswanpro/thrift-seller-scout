@@ -1,4 +1,4 @@
-"""sellerscout run        rebuild results/, assets/ and docs/index.html from data/"""
+"""sellerscout run        rebuild results/, assets/ and docs/tool/index.html from data/"""
 
 import argparse
 import json
@@ -83,7 +83,7 @@ def run(root: Path) -> dict:
             "market_share_of_runs",
         )
     }
-    site.write_page(root / "docs" / "index.html", site.page_data(table, markets, glow, planner.trip, week, cfg, keep))
+    site.write_page(root / "docs" / "tool" / "index.html", site.page_data(table, markets, glow, planner.trip, week, cfg, keep))
     log.info("planned week %.1f sign-ups, famous markets %.1f, on the right days %.1f", total(week), total(famous), total(right_days))
     return summary
 

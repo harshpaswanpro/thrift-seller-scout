@@ -1,0 +1,20 @@
+import { play } from './case.js'
+import { lane } from './scene.js'
+const DAY = ['Monday', 'Tuesday', 'Wednesday'], M = [[['Sarojini Nagar', 'Mon', 2.16], ['Lajpat Nagar', 'Mon', 1.17], ['Connaught Place', 'Sun', 1.11]], [['Greater Kailash M Block', 'Tue', 1.1], ['Sarojini Nagar', 'Mon', 2.16], ['Karol Bagh', 'Mon', 1.13]], [['Rajouri Garden', 'Wed', 1.1], ['Jwala Heri', 'Wed', 1.1], ['Lajpat Nagar', 'Mon', 1.17]]], full = { Mon: 'Monday', Tue: 'Tuesday', Wed: 'Wednesday', Sun: 'Sunday' }
+play({
+  repo: 'thrift-seller-scout', world: lane, look: { exposure: .95, bloom: .2, threshold: 1.25, vignette: .4 }, env: .45, bakeAt: [0, 2, 1], first: { open: true, now: true }, replay: 'Go to the market',
+  views: { intro: t => t ? [[.3, 1.9, 6.6], [0, 1.0, -3], 62] : [[1.1, 1.75, 5.2], [-1.05, 1.95, -3], 58], play: t => t ? [[0, 2.0, 6.8], [0, .5, -3], 64] : [[0, 1.8, 5.6], [0, 1.15, -3], 58], story: t => t ? [[-.3, 1.9, 6.6], [0, .8, -3], 62] : [[-1.0, 1.75, 5.2], [1.25, 1.9, -3], 58] },
+  game(api) {
+    let i = 0, sum = 0, peek = 0; const ok = []
+    const ask = (seen = false) => { api.dots(3, i, ok); api.set({ open: true }); api.dials([['Expected sign-ups', sum.toFixed(1), '', sum / 4.5]]); const e = api.html(M[i].map((m, k) => `<button class="mk" data-k="${k}"><b>${m[0]}</b><small>${seen ? `Closed on ${full[m[1]]}` : 'Closing day not checked'}</small></button>`).join('')); api.say(`${DAY[i]} morning, eleven o’clock`, i ? 'Where do you go today?' : 'You look for people who sell second-hand clothes, for a live auction app. One market a day. Where do you go first?'); api.acts([['Check the closing days', () => { peek++; ask(true) }, '', seen]], false); e.querySelectorAll('.mk').forEach(b => b.onclick = () => go(+b.dataset.k)) }
+    const go = k => { const m = M[i][k], shut = m[1] === DAY[i].slice(0, 3); ok.push(!shut); if (!shut) sum += m[2]; api.dots(3, i, ok); api.set({ open: !shut }); api.snd[shut ? 'bad' : 'good'](); api.dials([['Expected sign-ups', sum.toFixed(1), '', sum / 4.5]]); api.say(shut ? `${m[0]} is closed` : `${m[0]} is open`, shut ? `Every shutter says बंद, closed. It is the market’s day off, and your day is gone.` : `About ${m[2].toFixed(1)} sellers sign up on an average day here.${m[0] === 'Sarojini Nagar' ? ' It is known for surplus clothes, so it is worth double.' : ''}`); api.acts([[i === 2 ? 'See the result' : 'Next day', () => { i++; i < 3 ? ask() : end() }, 'go']]) }
+    const end = () => { const n = ok.filter(Boolean).length; api.set({ open: true }); api.dials([['Days with open shops', n, ' of 3', n / 3], ['Expected sign-ups', sum.toFixed(1), ' of 4.4 possible', sum / 4.44]]); api.say(n === 3 ? 'Not one day lost' : `${3 - n} day${n === 2 ? '' : 's'} lost at closed doors`, peek ? 'You checked the closing days. It costs one minute, and it is the biggest free gain of the whole week.' : 'One look at the closing days would have saved it. It costs one minute.'); api.acts([['See the answer', api.story, 'go'], ['Play again', api.again]]) }
+    ask()
+  },
+  steps: [
+    ['5.8', 'sign-ups in a week at six famous markets', 'Start on Monday at Sarojini Nagar, the most famous one, and every shutter is down. The first day brings nothing.', { open: false }],
+    ['8.0', 'with the same six markets on the right days', 'Seven of the 28 markets close on Monday. Changing the order costs nothing and wins more than any clever route.', { open: true }],
+    ['10.1', 'with better routes and better doors', 'Two or three small markets a day, close together. And at doubtful addresses, ring first: a call takes 3 minutes and a visit 12.', { open: true }],
+    ['28 of 34', 'places called “thrift” lend money', 'Search the map for “thrift” in Delhi and you find savings clubs, not clothes. Only 17 shops say thrift, vintage or surplus on the sign.', { open: true }],
+    ['6,918', 'real shops in 28 markets', 'The shops, the markets and the closing days are real. How often a seller says yes is my guess: 4 in 100, and more in used-clothes markets. <a href="tool/">Open the full game</a> to plan all six days.', { open: true }]]
+})

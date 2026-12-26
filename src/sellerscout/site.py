@@ -1,4 +1,4 @@
-"""Write docs/index.html: one self-contained page where you scout Delhi for a week."""
+"""Write docs/tool/index.html: one self-contained page where you scout Delhi for a week."""
 
 import json
 from pathlib import Path

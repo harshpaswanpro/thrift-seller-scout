@@ -33,7 +33,7 @@ def test_the_plan_beats_both_other_weeks(built):
 
 
 def test_the_page_carries_the_same_plan_and_no_shop_names(built):
-    html = (built / "docs" / "index.html").read_text(encoding="utf-8")
+    html = (built / "docs" / "tool" / "index.html").read_text(encoding="utf-8")
     data = json.loads(re.search(r"^const D=(.*);$", html, re.M).group(1))
     visits = pd.read_csv(built / "results" / "visits.csv")
     assert sum(len(shops) for day in data["plan"] for _, shops in day["steps"]) == len(visits)

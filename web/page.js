@@ -1,0 +1,9 @@
+export default {
+  slug: 'thrift-seller-scout', title: 'Closed on Monday', h1: 'Closed on <em>Monday</em>', layout: '', start: 'Go to the market', alt: 'A sunny market lane in Delhi with painted shops, awnings, clothes on lines and an auto-rickshaw.',
+  desc: 'Six days in Delhi to find people who sell second-hand clothes. The best tip costs nothing.',
+  intro: 'You have one week in Delhi to find sellers of second-hand clothes. You know the famous markets. Do you know when they are closed?',
+  src: '6,918 real shops in 28 markets.',
+  theme: '--back:#ffc98c;--fog:66 22 14;--text:#fff6e4;--soft:#f6cfa8;--panel:#fff6e4fa;--ptext:#421a10;--psoft:#7d4a35;--btn:#7c1f2d;--go:#ffc72e;--goink:#331800;--hot:#e8364f;--mark:#ffd23d;--rail:#f0d8b4;--read:#b51f3a;--dlg:#fff6e4;--dtext:#421a10;--hw:750;--ls:-.02em;--rad:12px;--h1:7.8vw;--h1m:15.5vw',
+  css: '#play #acts button:not(.go){background:#7c1f2d;color:#fff6e4}#txt a{color:#ffd23d}#dials{gap:10px}#dials>:not(.mk){flex:0 1 210px}.mk{flex:1 1 170px;display:grid;gap:3px;justify-content:start;justify-items:start;text-align:left;padding:12px 16px;background:#ffe0a8;color:#421a10}.mk b{font:700 18px/1.2 Body}.mk small{font-size:14.5px;color:#7d4a35}@media(max-width:820px){.mk{flex:1 1 100%;padding:8px 12px}.mk b{font-size:16px}}',
+  how: '<p>The sign-up numbers are averages for one day of knocking in each market, from my model.</p><h3>The full game</h3><p><a href="tool/">Open it</a> to travel by metro, knock on real shop names and plan all six days against the planner.</p><h3>What I guessed</h3><p>4 in 100 ordinary shops say yes, and 12 in 100 in used-clothes markets. A visit takes 12 minutes.</p><h3>What to be careful about</h3><p>I could not find the closing day of 13 markets. Shops also open late on some days. Ring before you travel.</p>'
+}

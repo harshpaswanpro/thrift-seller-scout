@@ -1,5 +1,7 @@
 # Thrift seller scout
 
+> **Six days in Delhi. Which markets?** Check the closing day first. It lifts sign-ups from 5.8 to 8.0 for free.
+
 **You have six days to sign up second-hand and surplus sellers in Delhi for a live auction app. Which markets do you visit, on which day, and which doors do you knock on?**
 
 A planner built on 6,918 real, independent fashion shops, with a game that lets you try to beat it.
@@ -101,3 +103,5 @@ The tests cover the data checks, closing days, routes, the ring-first rule, the 
 Places: [Overture Maps Foundation](https://overturemaps.org), with data from Meta, Microsoft, Foursquare, AllThePlaces and others. Licences, market guides and news reports are listed in [`data/README.md`](data/README.md). Code: [MIT](LICENSE).
 
 An independent project, not connected to Zoop or to any shop on the map.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
